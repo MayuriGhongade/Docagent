@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+langgraph
+faiss-cpu
+scikit-learn
+numpy
+pypdf
+httpx
+python-multipart
+pytest
+# optional, better embeddings (set EMBEDDING_BACKEND=st):
+# sentence-transformers

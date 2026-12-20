@@ -1,0 +1,14 @@
+[
+  {"q": "How many days of annual leave do employees get?", "source": "leave_policy.md", "must_contain": "24 days"},
+  {"q": "How many unused leave days can be carried forward?", "source": "leave_policy.md", "must_contain": "10 unused days"},
+  {"q": "When is a medical certificate needed for sick leave?", "source": "leave_policy.md", "must_contain": "3 consecutive days"},
+  {"q": "How long is maternity leave?", "source": "leave_policy.md", "must_contain": "26 weeks"},
+  {"q": "How do I reset my password?", "source": "it_support_faq.md", "must_contain": "self-service portal"},
+  {"q": "How long is the password reset link valid?", "source": "it_support_faq.md", "must_contain": "30 minutes"},
+  {"q": "What do I do if my laptop is stolen?", "source": "it_support_faq.md", "must_contain": "IT security team"},
+  {"q": "How fast does IT respond to critical issues?", "source": "it_support_faq.md", "must_contain": "2 hours"},
+  {"q": "What is the daily meal limit when travelling?", "source": "expense_policy.md", "must_contain": "1500 rupees"},
+  {"q": "Within how many days must expense claims be submitted?", "source": "expense_policy.md", "must_contain": "30 days"},
+  {"q": "Who approves claims above 10000 rupees?", "source": "expense_policy.md", "must_contain": "department head"},
+  {"q": "How can a rejected claim be appealed?", "source": "expense_policy.md", "must_contain": "finance team"}
+]
