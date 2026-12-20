@@ -13,6 +13,12 @@ If retrieval looks weak, the agent **rewrites the query and retries once** befor
 
 **Tech stack:** Python · LangGraph · FAISS · scikit-learn / sentence-transformers · FastAPI · Streamlit · pytest
 
+## Demo
+
+<p align="center">
+  <img src="Image/demo.png" alt="DocuAgent in action" width="900">
+</p>
+
 ---
 
 ## Features
@@ -168,14 +174,4 @@ Then set `EMBEDDING_BACKEND=st` in your `.env` and re-run ingestion.
 pytest -q                    # run the test suite
 python -m eval.run_eval      # retrieval evaluation (Hit@k, MRR)
 ```
-
-## Example questions
-
-With the bundled sample documents (leave policy, expense policy, IT support FAQ), try:
-
-- *"How many days of annual leave do I get?"*
-- *"What is the limit for meal expenses?"*
-- *"How do I reset my password?"*
-- *"What is 15% of 2400?"* (routes to the calculator tool)
-- *"What documents do you have?"* (routes to the list-documents tool)
 
