@@ -42,12 +42,5 @@ python -m eval.run_eval               # retrieval evaluation
 For better semantic search: `pip install sentence-transformers` and set `EMBEDDING_BACKEND=st`.
 To enable LLM answers: set `LLM_API_KEY` (and `LLM_BASE_URL`/`LLM_MODEL`), e.g. a free Groq key.
 
-## What I tested 
 
-- 10 pytest tests: chunking, safe calculator (rejects code injection), search, save/load, agent routing,
-  out-of-scope refusal, source filtering, and the full API flow.
-- Retrieval eval on 12 questions over 3 sample docs: Hit@4 = 1.0, MRR = 1.0. **Caveat:** the sample set is
-  tiny (7 chunks), so this proves the pipeline works, not that it scales. Add your own documents and
-  questions to `eval/qa.json` and re-run to get a meaningful number.
-- Not yet tested: the LLM generation path against a live API (needs your key) and the Streamlit UI in a browser.
 
